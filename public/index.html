@@ -1,0 +1,92 @@
+<!-- public/index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prefix Master - English Learning Game</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Emoji:wght@300&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="game-header">
+            <h1>🎯 PREFIX MASTER</h1>
+            <div class="header-controls">
+                <button id="settingsBtn" class="icon-btn">⚙️</button>
+                <button id="leaderboardBtn" class="icon-btn">🏆</button>
+            </div>
+        </div>
+
+        <div id="gameArea">
+            <div class="game-info">
+                <div class="score">Score: <span id="score">0</span></div>
+                <div class="question-counter">Question <span id="currentQ">1</span>/<span id="totalQ">10</span></div>
+                <div class="timer">⏱️ <span id="timer">30</span>s</div>
+            </div>
+
+            <div id="questionDisplay">
+                <div class="question-text" id="questionText">Loading...</div>
+                <div class="options-container" id="optionsContainer"></div>
+                <div class="explanation" id="explanation" style="display: none;"></div>
+            </div>
+
+            <div class="next-btn-container">
+                <button id="nextBtn" style="display: none;">Next Question →</button>
+            </div>
+        </div>
+
+        <!-- Settings Modal -->
+        <div id="settingsModal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h2>Game Settings</h2>
+                <div class="setting-group">
+                    <label>Language Mode:</label>
+                    <select id="languageMode">
+                        <option value="normal">Normal: The book on the table</option>
+                        <option value="semi">Semi Traduzido: The book on the table (O livro na mesa)</option>
+                        <option value="translated">Traduzido: O livro na mesa</option>
+                    </select>
+                </div>
+                <div class="setting-group">
+                    <label>Timer Duration (seconds):</label>
+                    <input type="number" id="timerDuration" min="10" max="60" value="30">
+                </div>
+                <div class="setting-group">
+                    <label>Sound Effects:</label>
+                    <input type="checkbox" id="soundEffect" checked>
+                </div>
+                <button id="saveSettings" class="btn-primary">Save Settings</button>
+            </div>
+        </div>
+
+        <!-- Leaderboard Modal -->
+        <div id="leaderboardModal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h2>🏆 Top Players</h2>
+                <div id="leaderboardList"></div>
+            </div>
+        </div>
+
+        <!-- End Game Modal -->
+        <div id="endGameModal" class="modal">
+            <div class="modal-content">
+                <h2>Game Over!</h2>
+                <p>Your Score: <span id="finalScore">0</span></p>
+                <div class="setting-group">
+                    <label>Enter your name:</label>
+                    <input type="text" id="playerName" maxlength="20" placeholder="Your name">
+                </div>
+                <button id="saveScore" class="btn-primary">Save Score</button>
+                <button id="playAgain" class="btn-secondary">Play Again</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>

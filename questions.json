@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "type": "multiple",
+      "question": "What does the prefix 'un-' mean?",
+      "options": ["Again", "Not or opposite of", "Before", "Wrongly"],
+      "correct": 1,
+      "explanation": "'Un-' means 'not' or 'opposite of'."
+    },
+    {
+      "id": 2,
+      "type": "multiple",
+      "question": "What does 're-' mean?",
+      "options": ["Not", "Before", "Again", "Wrong"],
+      "correct": 2,
+      "explanation": "'Re-' means 'again'."
+    },
+    {
+      "id": 3,
+      "type": "multiple",
+      "question": "What does 'pre-' mean?",
+      "options": ["After", "Before", "During", "Around"],
+      "correct": 1,
+      "explanation": "'Pre-' means 'before'."
+    },
+    {
+      "id": 4,
+      "type": "truefalse",
+      "question": "The prefix 'mis-' means 'wrongly'",
+      "options": ["True", "False"],
+      "correct": 0,
+      "explanation": "'Mis-' means 'wrongly' or 'badly'."
+    },
+    {
+      "id": 5,
+      "type": "multiple",
+      "question": "What does 'dis-' mean?",
+      "options": ["To like", "Not or opposite of", "Very much", "Again"],
+      "correct": 1,
+      "explanation": "'Dis-' means 'not' or 'opposite of'."
+    },
+    {
+      "id": 6,
+      "type": "multiple",
+      "question": "What does 'over-' mean?",
+      "options": ["Under", "Too much", "Not enough", "Around"],
+      "correct": 1,
+      "explanation": "'Over-' means 'too much'."
+    },
+    {
+      "id": 7,
+      "type": "truefalse",
+      "question": "The prefix 'under-' means 'too little'",
+      "options": ["True", "False"],
+      "correct": 0,
+      "explanation": "'Under-' means 'too little' or 'below'."
+    },
+    {
+      "id": 8,
+      "type": "multiple",
+      "question": "What does 'inter-' mean?",
+      "options": ["Within", "Between", "Against", "Around"],
+      "correct": 1,
+      "explanation": "'Inter-' means 'between'."
+    },
+    {
+      "id": 9,
+      "type": "multiple",
+      "question": "What does 'sub-' mean?",
+      "options": ["Above", "Below", "Around", "Through"],
+      "correct": 1,
+      "explanation": "'Sub-' means 'below'."
+    },
+    {
+      "id": 10,
+      "type": "truefalse",
+      "question": "The prefix 'super-' means 'above or beyond'",
+      "options": ["True", "False"],
+      "correct": 0,
+      "explanation": "'Super-' means 'above or beyond'."
+    },
+    {
+      "id": 11,
+      "type": "multiple",
+      "question": "What does 'anti-' mean?",
+      "options": ["For", "Against", "Before", "After"],
+      "correct": 1,
+      "explanation": "'Anti-' means 'against'."
+    },
+    {
+      "id": 12,
+      "type": "multiple",
+      "question": "What does 'auto-' mean?",
+      "options": ["Self", "Together", "Under", "Many"],
+      "correct": 0,
+      "explanation": "'Auto-' means 'self'."
+    },
+    {
+      "id": 13,
+      "type": "truefalse",
+      "question": "The prefix 'bi-' means 'two'",
+      "options": ["True", "False"],
+      "correct": 0,
+      "explanation": "'Bi-' means 'two'."
+    },
+    {
+      "id": 14,
+      "type": "multiple",
+      "question": "What does 'tri-' mean?",
+      "options": ["One", "Two", "Three", "Four"],
+      "correct": 2,
+      "explanation": "'Tri-' means 'three'."
+    },
+    {
+      "id": 15,
+      "type": "multiple",
+      "question": "What does 'mono-' mean?",
+      "options": ["One", "Many", "None", "Half"],
+      "correct": 0,
+      "explanation": "'Mono-' means 'one'."
+    },
+    {
+      "id": 16,
+      "type": "truefalse",
+      "question": "The prefix 'multi-' means 'many'",
+      "options": ["True", "False"],
+      "correct": 0,
+      "explanation": "'Multi-' means 'many'."
+    },
+    {
+      "id": 17,
+      "type": "multiple",
+      "question": "What does 'non-' mean?",
+      "options": ["Yes", "Not", "Again", "Before"],
+      "correct": 1,
+      "explanation": "'Non-' means 'not'."
+    },
+    {
+      "id": 18,
+      "type": "multiple",
+      "question": "What does 'co-' mean?",
+      "options": ["Alone", "Together", "Under", "After"],
+      "correct": 1,
+      "explanation": "'Co-' means 'together'."
+    },
+    {
+      "id": 19,
+      "type": "truefalse",
+      "question": "The prefix 'ex-' means 'former'",
+      "options": ["True", "False"],
+      "correct": 0,
+      "explanation": "'Ex-' means 'former'."
+    },
+    {
+      "id": 20,
+      "type": "multiple",
+      "question": "What does 'post-' mean?",
+      "options": ["Before", "After", "During", "Around"],
+      "correct": 1,
+      "explanation": "'Post-' means 'after'."
+    },
+    {
+      "id": 21,
+      "type": "multiple",
+      "question": "What does 'semi-' mean?",
+      "options": ["Full", "Half", "None", "Double"],
+      "correct": 1,
+      "explanation": "'Semi-' means 'half'."
+    },
+    {
+      "id": 22,
+      "type": "truefalse",
+      "question": "The prefix 'hyper-' means 'too much or excessive'",
+      "options": ["True", "False"],
+      "correct": 0,
+      "explanation": "'Hyper-' means excessive."
+    },
+    {
+      "id": 23,
+      "type": "multiple",
+      "question": "What does 'hypo-' mean?",
+      "options": ["Above", "Below", "Around", "Against"],
+      "correct": 1,
+      "explanation": "'Hypo-' means 'below'."
+    },
+    {
+      "id": 24,
+      "type": "multiple",
+      "question": "What does 'trans-' mean?",
+      "options": ["Across", "Under", "Before", "After"],
+      "correct": 0,
+      "explanation": "'Trans-' means 'across'."
+    },
+    {
+      "id": 25,
+      "type": "truefalse",
+      "question": "The prefix 'circum-' means 'around'",
+      "options": ["True", "False"],
+      "correct": 0,
+      "explanation": "'Circum-' means 'around'."
+    }
+  ]
+}
